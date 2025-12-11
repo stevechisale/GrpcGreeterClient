@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4771AD-C3B9-44AF-A519-E9776B66B923}|GrpcGreeterClient\\GrpcGreeterClient.csproj|c:\\users\\chisale.s\\source\\repos\\grpcgreeterclient\\grpcgreeterclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4771AD-C3B9-44AF-A519-E9776B66B923}|GrpcGreeterClient\\GrpcGreeterClient.csproj|solutionrelative:grpcgreeterclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterServer\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrpcGreeterServer\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterServer\\Services\\GreeterService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrpcGreeterServer\\Services\\GreeterService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4771AD-C3B9-44AF-A519-E9776B66B923}|GrpcGreeterClient\\GrpcGreeterClient.csproj|c:\\users\\chisale.s\\source\\repos\\grpcgreeterclient\\grpcgreeterclient\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6A4771AD-C3B9-44AF-A519-E9776B66B923}|GrpcGreeterClient\\GrpcGreeterClient.csproj|solutionrelative:grpcgreeterclient\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4771AD-C3B9-44AF-A519-E9776B66B923}|GrpcGreeterClient\\GrpcGreeterClient.csproj|c:\\users\\chisale.s\\source\\repos\\grpcgreeterclient\\grpcgreeterclient\\grpcgreeterclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6A4771AD-C3B9-44AF-A519-E9776B66B923}|GrpcGreeterClient\\GrpcGreeterClient.csproj|solutionrelative:grpcgreeterclient\\grpcgreeterclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterServer\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcGreeterServer\\Program.cs",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterServer\\Program.cs",
+              "RelativeToolTip": "GrpcGreeterServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:48:40.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GreeterService.cs",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterServer\\Services\\GreeterService.cs",
+              "RelativeDocumentMoniker": "GrpcGreeterServer\\Services\\GreeterService.cs",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterServer\\Services\\GreeterService.cs",
+              "RelativeToolTip": "GrpcGreeterServer\\Services\\GreeterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:48:19.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterClient\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcGreeterClient\\Program.cs",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterClient\\Program.cs",
+              "RelativeToolTip": "GrpcGreeterClient\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIAwwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:37:44.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GrpcGreeterClient",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterClient\\GrpcGreeterClient.csproj",
+              "RelativeDocumentMoniker": "GrpcGreeterClient\\GrpcGreeterClient.csproj",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterClient\\GrpcGreeterClient.csproj",
+              "RelativeToolTip": "GrpcGreeterClient\\GrpcGreeterClient.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T07:46:42.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "greet.proto",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterClient\\Protos\\greet.proto",
+              "RelativeDocumentMoniker": "GrpcGreeterClient\\Protos\\greet.proto",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeterClient\\GrpcGreeterClient\\Protos\\greet.proto",
+              "RelativeToolTip": "GrpcGreeterClient\\Protos\\greet.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-12-09T07:46:09.257Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
